@@ -13,5 +13,13 @@ A chess learning website for beginners.
 ## Built with
 HTML, CSS, JavaScript and chess.js
 
+## Project structure
+- `index.html` - page markup and shared chess-piece graphics
+- `styles.css` - layout, colors, components, and responsive styles
+- `data.js` - lesson, puzzle, and opening content
+- `app.js` - chess interactions, navigation, login, and saved progress
+
+Update lessons, puzzles, and openings in `data.js` by editing the named fields in `LESSONS`, `PUZZLES`, and `OPENINGS`.
+
 ## Credits
 Chess pieces by Cburnett, via Wikimedia Commons and cm-chessboard (CC BY-SA 3.0).
